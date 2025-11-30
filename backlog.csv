@@ -1,0 +1,12 @@
+title,body,labels,estimate
+"Infra: docker-compose dev environment","Crear docker-compose con Postgres, MinIO y scripts de inicio. Documentar variables de entorno.",infra;dev,3
+"DB: migraciones iniciales","Definir tablas books, formats, ingest_job, download_log y migraciones con Flyway.",backend;db,3
+"API: búsqueda y ficha","Implementar GET /api/v1/books y GET /api/v1/books/{id} con DTOs y tests.",backend;api,5
+"Crawler: ingest histórico","Job para ingestar catálogo histórico desde fuente configurada y persistir metadatos.",backend;crawler,8
+"UI: búsqueda y ficha (React)","Scaffold React app; página de búsqueda; página de ficha; integración con API.",frontend;ui,8
+"CI: pipeline básico","GitHub Actions para build, tests y docker build.",devops;ci,3
+"Download: endpoint y logs","POST /api/v1/books/{id}/download -> presigned URL o proxy + registro en download_log.",backend;security,5
+"Scheduler: incremental updates","Programar jobs incrementales con detection ETag/Last-Modified y backoff.",backend;jobs,5
+"Admin UI: jobs y reintentos","Interfaz admin para ver jobs, logs y reintentar elementos fallidos.",frontend;admin,5
+"Preview: PDF.js integration","Integrar viewer en la ficha y servir preview con token/CORS seguro.",frontend;ui,3
+"Integration tests + staging deploy","Testcontainers para integración y pipeline deploy a staging.",devops;tests,4

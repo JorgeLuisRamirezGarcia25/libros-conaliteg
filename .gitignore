@@ -1,0 +1,41 @@
+# Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Spring Boot
+logs/
+*.log
+
+# Maven
+/.mvn/
+**/target/
+
+# Gradle
+.gradle/
+build/
+
+# Node
+node_modules/
+dist/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.env
+secrets.yml
+
+# Docker
+docker-compose.override.yml
+
+# Testcontainers
+/target/test-classes/
